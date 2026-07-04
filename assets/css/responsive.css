@@ -1,0 +1,33 @@
+@media (max-width: 991px) {
+  section {
+    padding: 70px 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 42px;
+
+    text-align: center;
+  }
+
+  .hero-desc {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-badge {
+    display: block;
+
+    width: fit-content;
+
+    margin: auto auto 20px;
+  }
+
+  .hero {
+    text-align: center;
+  }
+}
